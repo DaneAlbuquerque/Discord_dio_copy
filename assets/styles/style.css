@@ -1,0 +1,263 @@
+@import url("https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Open sans", sans-serif;
+}
+
+/* Header styles */
+
+header {
+  width: 100vw;
+  height: 505px;
+}
+
+img#banner {
+  position: absolute;
+  object-fit: cover;
+  width: 428px;
+  height: 505px;
+}
+
+.container {
+  position: relative;
+  color: white;
+  z-index: 1;
+}
+
+h1.title {
+  font-family: "Luckiest Guy", cursive;
+  font-size: 32px;
+  width: 250px;
+  text-align: left;
+  padding-top: 50px;
+  padding-left: 22px;
+}
+
+p.banner-text {
+  font-size: 16px;
+  width: 381px;
+  padding: 20px 9px;
+  margin: 15px;
+}
+
+.btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+button {
+  width: 381px;
+  height: 54px;
+  border-radius: 28px;
+  border: none;
+  font-size: 16px;
+}
+
+button.botao1 {
+  background-color: #ffffff;
+  color: black;
+}
+
+button.botao2 {
+  background-color: #23272a;
+  color: #ffffff;
+}
+
+/* Section styles */
+
+.sessao,
+.sessao01,
+.sessao02,
+.sessaofinal {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#image1mobile {
+  display: none;
+}
+
+#image,
+#image1,
+#image2 {
+  width: 379px;
+  margin-top: 45px;
+  margin-bottom: 30px;
+}
+
+h2 {
+  font-size: 24px;
+  font-weight: 800;
+  width: 370px;
+}
+
+p {
+  font-size: 16px;
+  width: 378px;
+  margin: 20px 7px 40px;
+}
+
+.sessao01,
+.sessaofinal {
+  background-color: #f6f6f6;
+}
+
+/* Sessao Final styles */
+
+h1.final {
+  font-family: "Luckiest Guy", cursive;
+  color: #23272a;
+  font-size: 30px;
+  margin: 40px 20px;
+}
+
+#imagefinal {
+  width: 379px;
+  margin-bottom: 30px;
+}
+
+/* Footer styles */
+
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #23272a;
+  width: 429px;
+  height: 140px;
+}
+
+#logo {
+  width: 162px;
+}
+
+/* desktop */
+
+@media screen and (min-width: 992px) and (max-width: 1200px) {
+  header {
+    width: 100%;
+  }
+
+  img#banner {
+    position: absolute;
+    object-fit: fill;
+    width: 100%;
+    height: 459px;
+  }
+
+  .container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  h1.title {
+    font-family: "Luckiest Guy", cursive;
+    font-size: 45px;
+    width: 400px;
+    text-align: center;
+    padding-top: 80px;
+  }
+
+  p.banner-text {
+    text-align: center;
+    font-size: 16px;
+    width: 800px;
+  }
+
+  .btn {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 20px;
+  }
+
+  button.botao1 {
+    width: 205px;
+    height: 44px;
+  }
+
+  button.botao2 {
+    width: 281px;
+    height: 44px;
+  }
+
+  /* Section styles */
+
+  .sessao,
+  .sessao01,
+  .sessao02,
+  .sessaofinal {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+  }
+
+  #image,
+  #image2 {
+    width: 607px;
+    margin-top: 45px;
+  }
+
+  #image1mobile {
+    display: block;
+    padding-top: 30px;
+  }
+
+  #image1 {
+    display: none;
+  }
+
+  h2 {
+    font-size: 40px;
+  }
+
+  p {
+    font-size: 16px;
+    width: 348px;
+    margin: 20px 7px 40px;
+  }
+
+  /* Sessao Final styles */
+  .sessaofinal {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  h1.final {
+    text-align: center;
+    font-size: 40px;
+    width: 608px;
+    margin: 25px 20px;
+  }
+
+  .finaltext {
+    text-align: center;
+    width: 802px;
+    margin: 5px 0px;
+  }
+
+  #imagefinal {
+    width: 784px;
+  }
+
+  /* Footer styles */
+
+  footer {
+    width: 100%;
+    height: 134px;
+  }
+
+  #logo {
+    width: 230px;
+  }
+}
